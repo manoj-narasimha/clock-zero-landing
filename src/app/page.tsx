@@ -9,25 +9,25 @@ export default function Home() {
       <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-primary/10" />
       <div className="absolute -bottom-52 -right-32 h-96 w-96 rounded-full bg-accent/10" />
       
-      <main className="container z-10 mx-auto flex flex-col items-center gap-12 px-4 py-16 md:flex-row md:justify-between md:gap-16 md:py-24">
-        <div className="flex max-w-lg flex-col items-start text-left md:w-1/2">
+      <main className="container z-10 mx-auto flex flex-col items-center justify-center gap-12 px-4 py-16 text-center md:flex-row md:justify-between md:gap-16 md:py-24 md:text-left">
+        <div className="flex flex-col items-center md:items-start md:w-1/2 lg:max-w-lg">
         <Image
                   src={Logo}
                   alt="A stylish modern clock"
-                  width={200}
-                  height={200}
+                  width={150}
+                  height={150}
                   priority
-                  className="rounded-full"
+                  className="rounded-full md:w-[200px] md:h-[200px]"
                   data-ai-hint="modern clock"
                 />
           
-          <h2 className="mt-6 font-headline text-6xl font-black leading-tight text-foreground md:text-8xl">
+          <h2 className="mt-6 font-headline text-5xl font-black leading-tight text-foreground sm:text-6xl md:text-7xl lg:text-8xl">
             Coming
             <br />
             Soon
           </h2>
           
-          <p className="mt-6 font-body text-lg text-muted-foreground">
+          <p className="mt-6 max-w-md font-body text-base text-muted-foreground sm:text-lg">
             We're working hard to bring you something amazing. Stay tuned for the grand unveiling of our new website, featuring innovative timepieces and a seamless shopping experience.
           </p>
           
@@ -51,16 +51,16 @@ export default function Home() {
           </div>
         </div>
         
-        <div className="w-full md:w-1/2 md:pl-12">
-          <div className="relative mx-auto w-full max-w-md lg:max-w-lg">
+        <div className="flex w-full items-center justify-center md:w-1/2 md:pl-12">
+          <div className="relative w-full max-w-[280px] sm:max-w-md lg:max-w-lg">
              <div className="aspect-square rounded-full bg-gradient-to-br from-primary/20 via-accent/20 to-transparent p-2 shadow-2xl">
                 <Image
                   src={EggAnimation}
                   alt="A stylish modern clock"
-                  width={300}
-                  height={300}
+                  width={400}
+                  height={400}
                   priority
-                  className="rounded-full"
+                  className="rounded-full w-full h-auto"
                   data-ai-hint="modern clock"
                 />
              </div>
