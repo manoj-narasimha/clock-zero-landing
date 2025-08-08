@@ -1,5 +1,7 @@
 import Image from 'next/image';
 import { Twitter, Instagram, Facebook, Mail } from 'lucide-react';
+import EggAnimation from '../public/egg-animation.gif';
+import Logo from '../public/clock0-logo.svg';
 
 export default function Home() {
   return (
@@ -9,7 +11,15 @@ export default function Home() {
       
       <main className="container z-10 mx-auto flex flex-col items-center gap-12 px-4 py-16 md:flex-row md:justify-between md:gap-16 md:py-24">
         <div className="flex max-w-lg flex-col items-start text-left md:w-1/2">
-          <h1 className="font-headline text-2xl font-bold tracking-wider text-primary">Clock'O</h1>
+        <Image
+                  src={Logo}
+                  alt="A stylish modern clock"
+                  width={200}
+                  height={200}
+                  priority
+                  className="rounded-full"
+                  data-ai-hint="modern clock"
+                />
           
           <h2 className="mt-6 font-headline text-6xl font-black leading-tight text-foreground md:text-8xl">
             Coming
@@ -45,7 +55,7 @@ export default function Home() {
           <div className="relative mx-auto w-full max-w-md lg:max-w-lg">
              <div className="aspect-square rounded-full bg-gradient-to-br from-primary/20 via-accent/20 to-transparent p-2 shadow-2xl">
                 <Image
-                  src="https://placehold.co/600x600.png"
+                  src={EggAnimation}
                   alt="A stylish modern clock"
                   width={600}
                   height={600}
