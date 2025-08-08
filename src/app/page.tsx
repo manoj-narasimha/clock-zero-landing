@@ -5,7 +5,7 @@ import Logo from '../public/clock0-logo.svg';
 
 export default function Home() {
   return (
-    <div className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-background">
+    <div className="relative flex min-h-screen w-full items-center justify-center overflow-hidden bg-background text-foreground">
       <div className="absolute -top-40 -left-40 h-80 w-80 rounded-full bg-primary/10" />
       <div className="absolute -bottom-52 -right-32 h-96 w-96 rounded-full bg-accent/10" />
       
