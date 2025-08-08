@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['Fira Sans', 'sans-serif'],
+        headline: ['Bowlby One SC', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
