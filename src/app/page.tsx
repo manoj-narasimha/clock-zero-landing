@@ -57,8 +57,8 @@ export default function Home() {
                 <Image
                   src={EggAnimation}
                   alt="A stylish modern clock"
-                  width={600}
-                  height={600}
+                  width={300}
+                  height={300}
                   priority
                   className="rounded-full"
                   data-ai-hint="modern clock"
